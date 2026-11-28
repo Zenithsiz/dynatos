@@ -39,6 +39,7 @@ web-sys = { features = [
 	"HtmlHeadElement",
 	"HtmlImageElement",
 	"HtmlInputElement",
+	"HtmlSelectElement",
 	"HtmlTextAreaElement",
 	"InputEvent",
 	"Location",

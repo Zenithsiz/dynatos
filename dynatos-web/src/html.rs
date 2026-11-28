@@ -154,7 +154,7 @@ decl_elements! {
 	script,
 	search,
 	section,
-	select,
+	select: web_sys::HtmlSelectElement,
 	shadow,
 	slot,
 	small,

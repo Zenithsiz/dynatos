@@ -120,6 +120,7 @@ impl_as_parent! {
 						web_sys::HtmlHeadElement: {},
 						web_sys::HtmlImageElement: {},
 						web_sys::HtmlInputElement: {},
+						web_sys::HtmlSelectElement: {},
 						web_sys::HtmlTextAreaElement: {},
 					}
 				},
