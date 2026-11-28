@@ -33,6 +33,7 @@ pub mod run_queue;
 pub mod signal;
 pub mod split;
 pub mod trigger;
+pub mod try_or_default_signal;
 pub mod with_default;
 pub mod world;
 
@@ -64,6 +65,7 @@ pub use self::{
 	},
 	split::SplitSignal,
 	trigger::{Trigger, WeakTrigger},
+	try_or_default_signal::TryOrDefaultSignal,
 	with_default::{SignalWithDefault, WithDefault},
 	world::{GLOBAL_WORLD, GlobalWorld, THREAD_WORLD},
 };
