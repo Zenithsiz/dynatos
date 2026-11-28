@@ -16,10 +16,12 @@ impl<T> Collection for Vec<T> {
 	}
 
 	fn iter(&self) -> impl Iterator<Item = (Self::Key, &Self::Value)> {
+		#[expect(clippy::unnecessary_as_slice, reason = "False positive")]
 		self.as_slice().iter().enumerate()
 	}
 
 	fn values(&self) -> impl Iterator<Item = &Self::Value> {
+		#[expect(clippy::unnecessary_as_slice, reason = "False positive")]
 		self.as_slice().iter()
 	}
 }

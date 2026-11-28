@@ -14,7 +14,6 @@
 	macro_metavar_expr,
 	try_trait_v2,
 	try_trait_v2_residual,
-	unwrap_infallible,
 	arbitrary_self_types,
 	coverage_attribute,
 	share_trait

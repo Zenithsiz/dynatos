@@ -5,8 +5,7 @@ edition = "2024"
 
 [dependencies]
 
-thiserror   = { workspace = true }
-unicode-xid = { workspace = true }
+thiserror = { workspace = true }
 
 [lints]
 workspace = true

@@ -1,6 +1,6 @@
 //! `XHtml` parser for `dynatos-web`
 
-#![feature(pattern, try_blocks, try_trait_v2)]
+#![feature(pattern, try_blocks, try_trait_v2, char_is_xid)]
 
 use {
 	core::{
@@ -9,7 +9,6 @@ use {
 		str::pattern::Pattern,
 	},
 	std::collections::HashMap,
-	unicode_xid::UnicodeXID,
 };
 
 /// `XHtml`

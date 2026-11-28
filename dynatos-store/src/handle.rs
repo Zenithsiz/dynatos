@@ -7,7 +7,6 @@ use {
 		marker::PhantomData,
 		mem,
 	},
-
 };
 
 /// A handle to a store value.

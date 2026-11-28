@@ -9,7 +9,6 @@ edition = "2024"
 dynatos-util = { default-features = false, path = "../dynatos-util" }
 
 derive_more          = { features = ["full"], workspace = true }
-duplicate            = { workspace = true }
 extend               = { workspace = true }
 futures              = { workspace = true }
 itertools            = { workspace = true }

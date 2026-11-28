@@ -136,7 +136,6 @@ name = "dynatos-reactive"
 version = "0.1.0"
 dependencies = [
  "derive_more",
- "duplicate",
  "dynatos-util",
  "extend",
  "futures",
@@ -196,7 +195,6 @@ name = "dynatos-web-parser"
 version = "0.1.0"
 dependencies = [
  "thiserror",
- "unicode-xid",
 ]
 
 [[package]]
